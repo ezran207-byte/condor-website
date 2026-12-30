@@ -1,98 +1,58 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07130f">
-  <meta name="description" content="Official project information for Condor (CND), an ERC-20 token on Ethereum Mainnet.">
-  <title>Condor (CND) — Project Information</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #07130f;
-      --text: #eef7ef;
-      --muted: #a8b9ad;
-      --green: #9ee36b;
-      --gold: #d9bd72;
-      --line: rgba(190, 220, 192, .15);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh;
-      background: radial-gradient(ellipse at 50% -20%, #1a3b2b 0, var(--bg) 58%);
-      color: var(--text);
-      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    main { width: min(880px, calc(100% - 36px)); margin: 0 auto; padding: 64px 0 48px; }
-    header { text-align: center; margin-bottom: 34px; }
-    .logo {
-      width: 88px; height: 88px; object-fit: contain; border-radius: 22px;
-      box-shadow: 0 12px 40px rgba(0,0,0,.28); background: #0b1c14;
-    }
-    .eyebrow { color: var(--green); letter-spacing: .18em; text-transform: uppercase; font-size: .75rem; font-weight: 700; margin: 20px 0 8px; }
-    h1 { margin: 0; font-size: clamp(2.2rem, 8vw, 4rem); line-height: 1.08; letter-spacing: -.04em; }
-    .symbol { color: var(--gold); font-weight: 700; }
-    .intro { color: var(--muted); max-width: 620px; margin: 18px auto 0; }
-    .panel {
-      background: linear-gradient(145deg, rgba(16,41,31,.96), rgba(10,27,20,.96));
-      border: 1px solid var(--line); border-radius: 20px; padding: 26px;
-      box-shadow: 0 18px 60px rgba(0,0,0,.18); margin-top: 18px;
-    }
-    h2 { margin: 0 0 16px; font-size: 1.15rem; color: var(--green); }
-    .facts { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
-    .fact { padding: 14px; border: 1px solid var(--line); border-radius: 13px; background: rgba(0,0,0,.12); min-width: 0; }
-    .fact small { display: block; color: var(--muted); margin-bottom: 5px; }
-    .fact strong { display: block; overflow-wrap: anywhere; }
-    .address { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .86rem; }
-    a { color: var(--green); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .notice { color: var(--muted); font-size: .92rem; margin: 0; }
-    footer { text-align: center; color: #81958a; font-size: .82rem; padding-top: 28px; }
-    @media (max-width: 560px) {
-      main { padding-top: 42px; }
-      .panel { padding: 20px; }
-      .facts { grid-template-columns: 1fr; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07130f">
+<meta name="description" content="Official project information for Condor (CND), an ERC-20 token on Ethereum Mainnet.">
+<title>Condor (CND) — Project Information</title>
+<style>
+:root{color-scheme:dark;--bg:#07130f;--text:#eef7ef;--muted:#a8b9ad;--green:#9ee36b;--gold:#d9bd72;--line:rgba(190,220,192,.15)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#1a3b2b 0,var(--bg) 58%);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(880px,calc(100% - 36px));margin:0 auto;padding:64px 0 48px}
+header{text-align:center;margin-bottom:34px}
+.logo{width:88px;height:88px;object-fit:contain;border-radius:22px;box-shadow:0 12px 40px rgba(0,0,0,.28);background:#0b1c14}
+.eyebrow{color:var(--green);letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;font-weight:700;margin:20px 0 8px}
+h1{margin:0;font-size:clamp(2.2rem,8vw,4rem);line-height:1.08;letter-spacing:-.04em}
+.symbol{color:var(--gold);font-weight:700}
+.intro{color:var(--muted);max-width:620px;margin:18px auto 0}
+.panel{background:linear-gradient(145deg,rgba(16,41,31,.96),rgba(10,27,20,.96));border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 18px 60px rgba(0,0,0,.18);margin-top:18px}
+h2{margin:0 0 16px;font-size:1.15rem;color:var(--green)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fact{padding:14px;border:1px solid var(--line);border-radius:13px;background:rgba(0,0,0,.12);min-width:0}
+.fact small{display:block;color:var(--muted);margin-bottom:5px}
+.fact strong{display:block;overflow-wrap:anywhere}
+.address{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86rem}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.notice{color:var(--muted);font-size:.92rem;margin:0}
+footer{text-align:center;color:#81958a;font-size:.82rem;padding-top:28px}
+@media(max-width:560px){main{padding-top:42px}.panel{padding:20px}.facts{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-  <main>
-    <header>
-      <img class="logo"
-        src="https://raw.githubusercontent.com/Junior1244/condor-assets/f755ff43dfe096ef0d99241e50bcd0bea219e310/Condor-etherscan-logo.svg"
-        alt="Condor token logo">
-      <p class="eyebrow">Project information</p>
-      <h1>Condor <span class="symbol">(CND)</span></h1>
-      <p class="intro">Condor (CND) is an ERC-20 token deployed on Ethereum Mainnet. This page provides basic, verifiable information about the token and its smart contract.</p>
-    </header>
-
-    <section class="panel" aria-labelledby="token-details">
-      <h2 id="token-details">Token details</h2>
-      <div class="facts">
-        <div class="fact"><small>Token name</small><strong>Condor</strong></div>
-        <div class="fact"><small>Symbol</small><strong>CND</strong></div>
-        <div class="fact"><small>Network</small><strong>Ethereum Mainnet</strong></div>
-        <div class="fact"><small>Total supply</small><strong>1,000,000,000 CND</strong></div>
-        <div class="fact"><small>Decimals</small><strong>18</strong></div>
-        <div class="fact"><small>Contract source</small><strong><a href="https://etherscan.io/address/0x91e52b39A4adEdA84059B5D4a4317E40D4f8bf61#code" target="_blank" rel="noopener noreferrer">View verified contract on Etherscan ↗</a></strong></div>
-      </div>
-      <div class="fact" style="margin-top:16px">
-        <small>Contract address</small>
-        <strong class="address">0x91e52b39A4adEdA84059B5D4a4317E40D4f8bf61</strong>
-      </div>
-    </section>
-
-    <section class="panel" aria-labelledby="about">
-      <h2 id="about">About this page</h2>
-      <p class="notice">This is an informational page for the Condor (CND) token. Always verify the network and contract address before interacting with a token. This page does not represent an offer to sell or a promise of returns.</p>
-    </section>
-
-    <section class="panel" aria-labelledby="contact">
-      <h2 id="contact">Project contact</h2>
-      <p class="notice">A project contact email will be published here once the dedicated address has been created and verified.</p>
-    </section>
-
-    <footer>© 2026 Condor (CND). Project information.</footer>
-  </main>
+<main>
+<header>
+<img class="logo" src="https://raw.githubusercontent.com/Junior1244/condor-assets/f755ff43dfe096ef0d99241e50bcd0bea219e310/Condor-etherscan-logo.svg" alt="Condor token logo">
+<p class="eyebrow">Project information</p>
+<h1>Condor <span class="symbol">(CND)</span></h1>
+<p class="intro">Condor (CND) is an ERC-20 token deployed on Ethereum Mainnet. This page provides basic, verifiable information about the token and its smart contract.</p>
+</header>
+<section class="panel" aria-labelledby="token-details">
+<h2 id="token-details">Token details</h2>
+<div class="facts">
+<div class="fact"><small>Token name</small><strong>Condor</strong></div>
+<div class="fact"><small>Symbol</small><strong>CND</strong></div>
+<div class="fact"><small>Network</small><strong>Ethereum Mainnet</strong></div>
+<div class="fact"><small>Total supply</small><strong>1,000,000,000 CND</strong></div>
+<div class="fact"><small>Decimals</small><strong>18</strong></div>
+<div class="fact"><small>Contract source</small><strong><a href="https://etherscan.io/address/0x91e52b39A4adEdA84059B5D4a4317E40D4f8bf61#code" target="_blank" rel="noopener noreferrer">View verified contract on Etherscan ↗</a></strong></div>
+</div>
+<div class="fact" style="margin-top:16px"><small>Contract address</small><strong class="address">0x91e52b39A4adEdA84059B5D4a4317E40D4f8bf61</strong></div>
+</section>
+<section class="panel" aria-labelledby="about"><h2 id="about">About this page</h2><p class="notice">This is an informational page for the Condor (CND) token. Always verify the network and contract address before interacting with a token. This page does not represent an offer to sell or a promise of returns.</p></section>
+<section class="panel" aria-labelledby="contact"><h2 id="contact">Project contact</h2><p class="notice">For project enquiries, contact: <a href="mailto:Ezran207@gmail.com">Ezran207@gmail.com</a></p></section>
+<footer>© 2026 Condor (CND). Project information.</footer>
+</main>
 </body>
 </html>
