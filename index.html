@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07130f">
-<meta name="description" content="Official project information for Condor (CND), an ERC-20 token on Ethereum Mainnet.">
-<title>Condor (CND) — Project Information</title>
+<meta name="description" content="Official project information and approved token allocation for Condor (CND), an ERC-20 token on Ethereum Mainnet.">
+<title>Condor (CND) — Project Information & Tokenomics</title>
 <style>
 :root{color-scheme:dark;--bg:#07130f;--text:#eef7ef;--muted:#a8b9ad;--green:#9ee36b;--gold:#d9bd72;--line:rgba(190,220,192,.15)}
 *{box-sizing:border-box}
@@ -26,18 +26,27 @@ h2{margin:0 0 16px;font-size:1.15rem;color:var(--green)}
 .address{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86rem}
 a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
 .notice{color:var(--muted);font-size:.92rem;margin:0}
+.allocations{display:grid;gap:15px}
+.allocation{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 16px;align-items:center}
+.allocation strong{font-size:.96rem}
+.allocation .amount{color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+.track{grid-column:1/-1;height:9px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#16865b,#9ee36b)}
+.total{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:15px;margin-top:5px;font-weight:700}
+.status{display:inline-block;border:1px solid rgba(158,227,107,.35);color:var(--green);border-radius:999px;padding:4px 10px;font-size:.78rem;font-weight:700;letter-spacing:.04em;margin-bottom:12px}
 footer{text-align:center;color:#81958a;font-size:.82rem;padding-top:28px}
-@media(max-width:560px){main{padding-top:42px}.panel{padding:20px}.facts{grid-template-columns:1fr}}
+@media(max-width:560px){main{padding-top:42px}.panel{padding:20px}.facts{grid-template-columns:1fr}.allocation{gap:4px 8px}.allocation strong{font-size:.88rem}.allocation .amount{font-size:.85rem}}
 </style>
 </head>
 <body>
 <main>
 <header>
 <img class="logo" src="https://raw.githubusercontent.com/Junior1244/condor-assets/f755ff43dfe096ef0d99241e50bcd0bea219e310/Condor-etherscan-logo.svg" alt="Condor token logo">
-<p class="eyebrow">Project information</p>
+<p class="eyebrow">Official project information</p>
 <h1>Condor <span class="symbol">(CND)</span></h1>
-<p class="intro">Condor (CND) is an ERC-20 token deployed on Ethereum Mainnet. This page provides basic, verifiable information about the token and its smart contract.</p>
+<p class="intro">Condor (CND) is an ERC-20 token deployed on Ethereum Mainnet. This page provides project information, the verified smart contract reference and the approved token allocation.</p>
 </header>
+
 <section class="panel" aria-labelledby="token-details">
 <h2 id="token-details">Token details</h2>
 <div class="facts">
@@ -50,9 +59,40 @@ footer{text-align:center;color:#81958a;font-size:.82rem;padding-top:28px}
 </div>
 <div class="fact" style="margin-top:16px"><small>Contract address</small><strong class="address">0x91e52b39A4adEdA84059B5D4a4317E40D4f8bf61</strong></div>
 </section>
-<section class="panel" aria-labelledby="about"><h2 id="about">About this page</h2><p class="notice">This is an informational page for the Condor (CND) token. Always verify the network and contract address before interacting with a token. This page does not represent an offer to sell or a promise of returns.</p></section>
-<section class="panel" aria-labelledby="contact"><h2 id="contact">Project contact</h2><p class="notice">For project enquiries, contact: <a href="mailto:Ezran207@gmail.com">Ezran207@gmail.com</a></p></section>
-<footer>© 2026 Condor (CND). Project information.</footer>
+
+<section class="panel" aria-labelledby="tokenomics">
+<h2 id="tokenomics">Approved token allocation</h2>
+<p class="notice">The following allocation has been approved for the full fixed supply of 1,000,000,000 CND.</p>
+<div class="allocations" style="margin-top:22px">
+<div class="allocation"><strong>Community and ecosystem</strong><span class="amount">35% · 350,000,000 CND</span><div class="track"><div class="fill" style="width:35%"></div></div></div>
+<div class="allocation"><strong>Treasury and development</strong><span class="amount">20% · 200,000,000 CND</span><div class="track"><div class="fill" style="width:20%"></div></div></div>
+<div class="allocation"><strong>Liquidity reserve</strong><span class="amount">15% · 150,000,000 CND</span><div class="track"><div class="fill" style="width:15%"></div></div></div>
+<div class="allocation"><strong>Partnerships and merchant adoption</strong><span class="amount">15% · 150,000,000 CND</span><div class="track"><div class="fill" style="width:15%"></div></div></div>
+<div class="allocation"><strong>Team and long-term contributors</strong><span class="amount">10% · 100,000,000 CND</span><div class="track"><div class="fill" style="width:10%"></div></div></div>
+<div class="allocation"><strong>Contingency reserve</strong><span class="amount">5% · 50,000,000 CND</span><div class="track"><div class="fill" style="width:5%"></div></div></div>
+<div class="total"><span>Total allocation</span><span>100% · 1,000,000,000 CND</span></div>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="allocation-status">
+<h2 id="allocation-status">Allocation and release status</h2>
+<span class="status">APPROVED ALLOCATION · IMPLEMENTATION PENDING</span>
+<p class="notice">The allocation percentages and amounts above are the approved Condor project allocation. The allocation plan does not mean that separate allocation wallets, vesting contracts or token locks have already been deployed, or that tokens have been transferred to the listed categories.</p>
+<p class="notice" style="margin-top:12px">The team and long-term contributor allocation is intended to be subject to a transparent vesting schedule. The specific vesting duration, release intervals, wallet structure and on-chain implementation will be published before any corresponding tokens are released.</p>
+<p class="notice" style="margin-top:12px">No public token distribution or liquidity deployment has commenced. Any future implementation and release will be reflected in the project's public disclosures and verifiable on-chain records.</p>
+</section>
+
+<section class="panel" aria-labelledby="about">
+<h2 id="about">About this page</h2>
+<p class="notice">This is an informational page for the Condor (CND) token. Always verify the network and contract address before interacting with a token. This page does not represent an offer to sell, a promise of returns, or a guarantee of market value or liquidity.</p>
+</section>
+
+<section class="panel" aria-labelledby="contact">
+<h2 id="contact">Project contact</h2>
+<p class="notice">For project enquiries, contact: <a href="mailto:Ezran207@gmail.com">Ezran207@gmail.com</a></p>
+</section>
+
+<footer>© 2027 Condor (CND). Project information.</footer>
 </main>
 </body>
 </html>
